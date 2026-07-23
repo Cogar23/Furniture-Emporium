@@ -1,0 +1,21 @@
+h1 {
+  font-size: 70px;
+}
+.Description {
+  color: #f1f504;
+  font-size: 14pt;
+}
+.titles {
+  margin: 20px;
+  padding: 30px;
+  color: #f1f504;
+}
+article {
+  background-color: #2f1395;
+}
+button {
+  background-color: crimson;
+}
+.price {
+  color: #f1f504;
+}
